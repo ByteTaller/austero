@@ -1,0 +1,20 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Austero</title><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css"></head>
+<body><header><h1>Austero</h1><p>Tokens bajo control. Prompts al mínimo.</p></header>
+<main>
+<section class="card"><h2>Semana <span id="range"></span></h2>
+<div class="hero"><b id="pct">0%</b><span id="used">0 tokens</span></div>
+<div class="bar"><i id="fill"></i></div><p id="status"></p>
+<div class="row"><input id="cap" type="number" min="0" placeholder="Tope semanal"><button id="saveCap">Guardar tope</button></div>
+<div class="presets" id="presets"></div>
+<div id="days" class="days"></div>
+<h3>Registrar uso</h3><div class="row"><input id="amt" type="number" min="1" placeholder="Tokens"><input id="label" placeholder="Etiqueta"><input id="date" type="date"><button id="add">Registrar</button></div>
+<ul id="entries"></ul></section>
+<section class="card"><h2>Analizador de prompt</h2>
+<textarea id="prompt" rows="8" placeholder="Pega tu prompt aquí…"></textarea>
+<div class="row"><select id="level"><option>Suave</option><option selected>Austero</option><option>Extremo</option></select>
+<button id="compress">Comprimir</button></div>
+<p id="stats"></p><textarea id="out" rows="6" readonly placeholder="Prompt comprimido"></textarea>
+<div class="row"><button id="copy">Copiar</button><button id="reg">Registrar en contador</button></div>
+<p id="kept"></p><h3>Historial</h3><ul id="hist"></ul></section>
+</main><script src="app.js"></script></body></html>
