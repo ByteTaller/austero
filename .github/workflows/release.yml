@@ -15,7 +15,12 @@ jobs:
       - if: runner.os == 'Windows'
         run: npm run dist:win
       - uses: actions/upload-artifact@v4
-        with: {name: austero-${{ runner.os }}, path: "dist/*.{AppImage,deb,exe}"}
+        with:
+                  name: austero-${{ runner.os }}
+                            path: |
+                                dist/*.AppImage
+                                            dist/*.deb
+                                            dist/*.exe
   android:
     runs-on: ubuntu-latest
     steps:
